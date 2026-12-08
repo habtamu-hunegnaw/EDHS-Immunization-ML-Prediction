@@ -1,0 +1,27 @@
+# Restricted data and derived microdata
+*.sav
+*.SAV
+*.dta
+*.por
+*.csv
+*.xlsx
+*.xls
+*.parquet
+data/
+private_data/
+processed_data/
+outputs/individual_level/
+
+# Model artifacts and credentials
+*.pkl
+*.joblib
+*.cbm
+*.model
+.env
+.env.*
+
+# Python/Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
