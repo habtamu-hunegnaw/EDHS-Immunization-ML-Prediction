@@ -1,0 +1,12 @@
+numpy
+pandas
+pyreadstat
+openpyxl
+matplotlib
+scikit-learn
+catboost
+xgboost
+lightgbm
+shap
+imbalanced-learn
+optuna
